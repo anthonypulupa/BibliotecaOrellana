@@ -1,0 +1,9 @@
+ec\edu\espoch\bibliotecaorellana\modelo\Libros.class
+ec\edu\espoch\bibliotecaorellana\modelo\Estanterias.class
+ec\edu\espoch\bibliotecaorellana\modelo\Lectores.class
+ec\edu\espoch\bibliotecaorellana\modelo\tiposTarjetas.class
+ec\edu\espoch\bibliotecaorellana\modelo\Tarjeta.class
+ec\edu\espoch\bibliotecaorellana\BibliotecaOrellana.class
+ec\edu\espoch\bibliotecaorellana\modelo\Registros.class
+ec\edu\espoch\bibliotecaorellana\modelo\estadosLibros.class
+ec\edu\espoch\bibliotecaorellana\modelo\zonasPermitidas.class
